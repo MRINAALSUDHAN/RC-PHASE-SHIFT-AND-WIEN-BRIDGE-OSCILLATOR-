@@ -1,5 +1,5 @@
-# NAME : PREM KUMAR S
-# REG NO : 212225060207
+# NAME : MRINAAL SUDHAN V S
+# REG NO : 212225060170
 # RC PHASE SHIFT AND WIEN BRIDGE OSCILLATOR
 ## AIM:
 To construct a RC phase shift and Wien bridge oscillator to generate sine wave using op-amp.
